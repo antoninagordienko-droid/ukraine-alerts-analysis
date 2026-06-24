@@ -11,6 +11,6 @@ This Python script performs a high-performance vectorized analysis of air raid a
 1. Place your data file named `official_data_en.csv` in the project directory.
 2. Run the script:
    ```bash
-   python main.py
+   python alert_analysis.py
 
 ## Analysis Results ### Weekly Threat Exposure Profile ![Weekly Profile](weekly_seasonality.png)
